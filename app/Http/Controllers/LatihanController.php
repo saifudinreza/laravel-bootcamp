@@ -6,11 +6,11 @@ use Illuminate\Http\Request;
 
 class LatihanController extends Controller
 {
-    public function index(string $nama = 'saya')
+    public function index()
     {
         $data = [
-            'nama' => $nama,
-            'materi' => 'Laravel Intro',
+            "nama" => "saifudin reza",
+            "materi" => "Laravel Intro",
         ];
 
         return view('sapaan', $data);
